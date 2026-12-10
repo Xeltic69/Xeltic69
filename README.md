@@ -15,6 +15,7 @@ mostly for new standards and EU regulation that so far only had commercial tools
 | [**eu-drivers-hours**](https://github.com/Xeltic69/eu-drivers-hours) | EU drivers' hours rule engine (Reg. 561/2006 + Mobility Package): infringements with MSI/VSI/SI/MI severity and remaining driving time. | Python |
 | [**cbamkit**](https://github.com/Xeltic69/cbamkit) | EU CBAM calculator: CN scope, default values, benchmarks and certificate estimates as versioned, cited legal data. | Python |
 | [**carfkit**](https://github.com/Xeltic69/carfkit) | Build and validate OECD CARF / EU DAC8 crypto-asset reporting XML: typed models, XSD + 42 business rules. | Python |
+| [**office-a11y**](https://github.com/Xeltic69/office-a11y) | Accessibility checker for DOCX/PPTX against WCAG 2.2 and EN 301 549 clause 10. Library for Node and browser, CLI with JSON and SARIF output. | TypeScript |
 
 All projects are MIT-licensed, tested on Linux and Windows, and open for issues and pull requests.
 

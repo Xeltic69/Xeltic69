@@ -22,23 +22,26 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 
 ### 🤝 Open-source contributions
 
+<!-- CONTRIB:START -->
 **117 merged pull requests** across **46 projects** — mostly bug fixes with regression tests.
 
 | Project | Merged PRs |
 |---|---|
-| [tatuylonen/wiktextract](https://github.com/tatuylonen/wiktextract/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 17 |
-| [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 17 |
-| [alecthomas/chroma](https://github.com/alecthomas/chroma/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 5 |
-| [open-web-security/open-suite](https://github.com/open-web-security/open-suite/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 5 |
-| [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 4 |
-| [dbcli/mycli](https://github.com/dbcli/mycli/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 3 |
-| [floci-io/floci](https://github.com/floci-io/floci/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 3 |
-| [meriyah/meriyah](https://github.com/meriyah/meriyah/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 3 |
-| [bazel-contrib/buildtools](https://github.com/bazel-contrib/buildtools/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 3 |
-| [pypa/virtualenv](https://github.com/pypa/virtualenv/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 2 |
-| [JSQLParser/JSqlParser](https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 2 |
-| [pypa/pipx](https://github.com/pypa/pipx/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged), [johnkerl/miller](https://github.com/johnkerl/miller/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged), [wader/fq](https://github.com/wader/fq/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged), [espnet/espnet](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3AXeltic69+is%3Amerged) | 1 each |
+| [HakanSeven12/OpenCADStudio](https://github.com/HakanSeven12/OpenCADStudio/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 17 |
+| [tatuylonen/wiktextract](https://github.com/tatuylonen/wiktextract/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 17 |
+| [alecthomas/chroma](https://github.com/alecthomas/chroma/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
+| [open-web-security/open-suite](https://github.com/open-web-security/open-suite/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
+| [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
+| [xevrion/hatchzip](https://github.com/xevrion/hatchzip/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
+| [bazel-contrib/buildtools](https://github.com/bazel-contrib/buildtools/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 3 |
+| [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 3 |
+| [dbcli/mycli](https://github.com/dbcli/mycli/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 3 |
+| [floci-io/floci](https://github.com/floci-io/floci/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 3 |
+| [meriyah/meriyah](https://github.com/meriyah/meriyah/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 3 |
+| [t8y2/motty](https://github.com/t8y2/motty/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 3 |
+| …and 34 more projects | 47 |
 
-➡️ [All merged pull requests](https://github.com/search?q=author%3AXeltic69+type%3Apr+is%3Amerged+-user%3AXeltic69&type=pullrequests)
+➡️ [All merged pull requests](https://github.com/search?q=author%3AXeltic69%20type%3Apr%20is%3Amerged%20-user%3AXeltic69&type=pullrequests)
+<!-- CONTRIB:END -->
 
 <sub>The forks on this profile exist only to send pull requests upstream.</sub>

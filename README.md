@@ -49,7 +49,7 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 ### 🤝 Open-source contributions
 
 <!-- CONTRIB:START -->
-**145 merged pull requests** across **50 projects** — mostly bug fixes with regression tests.
+**152 merged pull requests** across **52 projects** — mostly bug fixes with regression tests.
 
 | Project | Merged PRs |
 |---|---|
@@ -59,13 +59,13 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 | [alecthomas/chroma](https://github.com/alecthomas/chroma/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
 | [floci-io/floci](https://github.com/floci-io/floci/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
 | [open-web-security/open-suite](https://github.com/open-web-security/open-suite/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
+| [t8y2/motty](https://github.com/t8y2/motty/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
+| [xevrion/hatchzip](https://github.com/xevrion/hatchzip/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
 | [aeron-io/agrona](https://github.com/aeron-io/agrona/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
 | [bazel-contrib/buildtools](https://github.com/bazel-contrib/buildtools/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
-| [t8y2/motty](https://github.com/t8y2/motty/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
+| [meriyah/meriyah](https://github.com/meriyah/meriyah/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
 | [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
-| [xevrion/hatchzip](https://github.com/xevrion/hatchzip/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
-| [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 3 |
-| …and 38 more projects | 64 |
+| …and 40 more projects | 68 |
 
 ➡️ [All merged pull requests](https://github.com/search?q=author%3AXeltic69%20type%3Apr%20is%3Amerged%20-user%3AXeltic69&type=pullrequests)
 <!-- CONTRIB:END -->

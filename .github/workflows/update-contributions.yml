@@ -17,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # the tip of main when the job runs, not when it was queued
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -37,4 +40,6 @@ jobs:
           git config user.email "113298145+Xeltic69@users.noreply.github.com"
           git add README.md
           git commit -m "Update open-source contributions"
-          git push
+          # main may have moved since this run checked out its commit
+          git pull --rebase origin main
+          git push origin HEAD:main

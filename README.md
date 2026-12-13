@@ -49,7 +49,7 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 ### 🤝 Open-source contributions
 
 <!-- CONTRIB:START -->
-**159 merged pull requests** across **52 projects** — mostly bug fixes with regression tests.
+**161 merged pull requests** across **54 projects** — mostly bug fixes with regression tests.
 
 | Project | Merged PRs |
 |---|---|
@@ -65,7 +65,7 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 | [bazel-contrib/buildtools](https://github.com/bazel-contrib/buildtools/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
 | [meriyah/meriyah](https://github.com/meriyah/meriyah/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
 | [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
-| …and 40 more projects | 75 |
+| …and 42 more projects | 77 |
 
 ➡️ [All merged pull requests](https://github.com/search?q=author%3AXeltic69%20type%3Apr%20is%3Amerged%20-user%3AXeltic69&type=pullrequests)
 <!-- CONTRIB:END -->

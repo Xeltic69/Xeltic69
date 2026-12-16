@@ -49,7 +49,7 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 ### 🤝 Open-source contributions
 
 <!-- CONTRIB:START -->
-**169 merged pull requests** across **57 projects** — mostly bug fixes with regression tests.
+**171 merged pull requests** across **59 projects** — mostly bug fixes with regression tests.
 
 | Project | Merged PRs |
 |---|---|
@@ -65,7 +65,7 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 | [aeron-io/agrona](https://github.com/aeron-io/agrona/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
 | [bazel-contrib/buildtools](https://github.com/bazel-contrib/buildtools/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
 | [meriyah/meriyah](https://github.com/meriyah/meriyah/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 4 |
-| …and 45 more projects | 83 |
+| …and 47 more projects | 85 |
 
 ➡️ [All merged pull requests](https://github.com/search?q=author%3AXeltic69%20type%3Apr%20is%3Amerged%20-user%3AXeltic69&type=pullrequests)
 <!-- CONTRIB:END -->

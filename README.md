@@ -58,7 +58,7 @@ All projects are MIT-licensed, tested on Linux and Windows, and open for issues 
 | [dbcli/mycli](https://github.com/dbcli/mycli/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 6 |
 | [alecthomas/chroma](https://github.com/alecthomas/chroma/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
 | [floci-io/floci](https://github.com/floci-io/floci/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
-| [open-web-security/open-suite](https://github.com/open-web-security/open-suite/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
+| [osert-org/osert-suite](https://github.com/osert-org/osert-suite/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
 | [t8y2/motty](https://github.com/t8y2/motty/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
 | [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
 | [xevrion/hatchzip](https://github.com/xevrion/hatchzip/pulls?q=is%3Apr%20author%3AXeltic69%20is%3Amerged) | 5 |
